@@ -4,6 +4,14 @@
 
 🌐 [Live demo](https://ecommerce-8hf1.vercel.app)
 
+## 📸 Screenshots
+
+![FreshCart home page](docs/screenshots/home.jpg)
+
+| Products | Categories | Product page |
+| :---: | :---: | :---: |
+| ![Products with price filter and sorting](docs/screenshots/products.jpg) | ![Shop by category](docs/screenshots/categories.jpg) | ![Product details with add to cart](docs/screenshots/product.jpg) |
+
 ## 🎯 The problem
 
 Shoppers need to find a product quickly, keep the ones they like and pay without getting lost between pages.
